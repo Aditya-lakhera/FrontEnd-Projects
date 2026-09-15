@@ -5,4 +5,5 @@
 5. Create search Bar Functionality
 6.Create search suggestions
 7.Implement Debouncing in search to optimize API calls.
+8.Setup the redux store to store the products data
 React Router Dom

@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import SearchIcon from '../assets/searchIcon';
+import { Link } from 'react-router-dom';
 
 const Searchbar = () => {
   const [searchQuery, setSearchQuery] = useState('');
@@ -86,7 +87,7 @@ const Searchbar = () => {
 
           {!loading &&
             searchResults.map((product) => (
-              <div
+              <Link to={`/products/${product.id}`}
                 key={product.id}
                 className="flex cursor-pointer items-center gap-3 border-b border-gray-100
                 px-3 py-3 transition hover:bg-gray-50 last:border-b-0"
@@ -106,7 +107,7 @@ const Searchbar = () => {
                     ${product.price}
                   </p>
                 </div>
-              </div>
+              </Link>
             ))}
         </div>
       )}
